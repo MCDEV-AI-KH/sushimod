@@ -1,0 +1,41 @@
+# Gradle
+.gradle/
+build/
+out/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+
+# Minecraft 実行環境
+run/
+runs/
+logs/
+crash-reports/
+
+# 秘密情報
+.env
+*.local.json
+.claude/settings.local.json
+
+# OS
+Thumbs.db
+.DS_Store
+
+# NeoForge MDK 由来
+.run/
+.eclipse/
+.factorypath
+.apt_generated
+.springBeans
+.sts4-cache
+**/src/generated/**/.cache/
+repo/

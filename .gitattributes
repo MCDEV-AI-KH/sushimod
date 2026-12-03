@@ -1,0 +1,14 @@
+# Disable autocrlf on generated files, they always generate with LF
+# Add any extra files or paths here to make git stop saying they
+# are changed when only line endings change.
+src/generated/**/.cache/* text eol=lf
+src/generated/**/*.json text eol=lf
+
+# gradlew は Linux（GitHub Actions）で実行するので LF 固定
+gradlew text eol=lf
+*.bat text eol=crlf
+
+# フックのスクリプトは bash / sh で動かすので LF 固定（CRLF だと動かない）
+*.sh text eol=lf
+.claude/hooks/* text eol=lf
+.githooks/* text eol=lf
