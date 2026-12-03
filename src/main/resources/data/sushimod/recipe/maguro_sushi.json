@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:wheat",
+    "minecraft:salmon"
+  ],
+  "result": {
+    "id": "sushimod:maguro_sushi"
+  }
+}
